@@ -40,24 +40,24 @@ The movement of the agent is by the shortest root they find to the correct posit
 ### The agents
 ![](https://cdn1.bbcode0.com/uploads/2020/12/13/96ed4d6e874a1918ecbb3107d6ce0be2-full.jpg) 
 
-The agents that travels on the graph are rad with a title mark of their id.
+The agents that travel on the graph are rad with a title mark of their id.
 
 ![](https://cdn1.bbcode0.com/uploads/2020/12/13/7aa4fc37196856fa2b74d4fd066f9cde-full.jpg)
 
-The agent's grade depand on the sum and values of the pokemons each one catch and update on the right corner of the graph.
-The scour board resizes according to the amount of agents that travels on the graph.
+The agent's grade depends on the sum and values of the pokemons each one catch and update on the right corner of the graph.
+The scour board resizes according to the number of agents that travel on the graph.
 
 ### The pokemons
 
 ![](https://cdn1.bbcode0.com/uploads/2020/12/13/cbfd25ae47ca72e06af1a2f33cf00bd6-full.jpg)
 
-Thier are two kinds of pokemons on the board, green and yellow.
-The green ones are directed from vertex with a smalle key to one with a bigger key ,and the yellow pokemons are directed from vertex with a big key to a smaller key.
-Each pokemon has a mark with the same color that represent the value of the pokemon.
+There are two kinds of pokemons on the board, green and yellow.
+The green ones are directed from the vertex with a small key to one with a bigger key, and the yellow pokemons are directed from the vertex with a big key to a smaller key.
+Each pokemon has a mark with the same color that represents the value of the pokemon.
 
 ### The time
 
 ![](https://cdn1.bbcode0.com/uploads/2020/12/13/d4a2a33d78f087ea8b70378256713334-full.jpg)
   
-The scnerios are running for 60 seconds and timer counting how meny seconds left to the game to end.
-The timer located in the left corner and it's update for each second the game is running.      
+The scenarios are running for 60 seconds and the timer counting how many seconds left for the game to end.
+The timer located in the left corner and its update for each second the game is running.      
