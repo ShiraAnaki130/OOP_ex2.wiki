@@ -3,10 +3,10 @@
 # pokemon challange
 
 ## What is the pokemon challenge?
-the pokemon challenge is a game where agents try to catch as many pokemons as possible.
-the game has 24 scenarios of playgrounds. playgrounds are graphs on which pokemons spawns.
-the agents travel on the playgrounds and catch every pokemon they meet.
-the agents movement is based on algorithms that try to find the best route possible.  
+The pokemon challenge is a game where agents try to catch as many pokemons as possible.
+The game has 24 scenarios of playgrounds. playgrounds are graphs on which pokemons spawns.
+The agents travel on the playgrounds and catch every pokemon they meet.
+The agents movement is based on algorithms that try to find the best route possible.  
 ![](https://cdn1.bbcode0.com/uploads/2020/12/13/f62f696b6b69312de98e2e432892c398-full.png)
 
 ## How pokemon challenge is built?
@@ -27,6 +27,37 @@ The agents try not to go to the same pokemon and if they see that the shortest p
 ### The pokemons
 The color of the pokemon is based on the direction of the edge he is currently on.
 If the direction of the pokemon edge is starting with a smaller key from the destination key the type of the pokemon is -1 and the color will be green, otherwise, the type of the pokemon is 1 and his color will be yellow.
-each pokemon has credit points for the agents to collect, each time the agents eat the pokemon another one will appear.
+Each pokemon has credit points for the agents to collect, each time the agents eat the pokemon another one will appear.
 
- 
+## How the game go?
+In each scenario, the agents have 60 seconds to catch as many pokemon they can.
+They are starting the game in the correct position to catch the pokemon with the biggest value on the board.
+The agent selects the next pokemon by his distance from the current pokemon they catch if they are more then one agent, the agents check if the pokemon is a target for other agents and try to go to the next closest pokemon there are times the agents can't choose the closest pokemon and they go to biggest pokemon on the board.
+The movement of the agent is by the shortest root they find to the correct position to catch the pokemon.
+
+## The graphics
+
+### The agents
+![](https://cdn1.bbcode0.com/uploads/2020/12/13/96ed4d6e874a1918ecbb3107d6ce0be2-full.jpg) 
+
+The agents that travels on the graph are rad with a title mark of their id.
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/13/7aa4fc37196856fa2b74d4fd066f9cde-full.jpg)
+
+The agent's grade depand on the sum and values of the pokemons each one catch and update on the right corner of the graph.
+The scour board resizes according to the amount of agents that travels on the graph.
+
+### The pokemons
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/13/cbfd25ae47ca72e06af1a2f33cf00bd6-full.jpg)
+
+Thier are two kinds of pokemons on the board, green and yellow.
+The green ones are directed from vertex with a smalle key to one with a bigger key ,and the yellow pokemons are directed from vertex with a big key to a smaller key.
+Each pokemon has a mark with the same color that represent the value of the pokemon.
+
+### The time
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/13/d4a2a33d78f087ea8b70378256713334-full.jpg)
+  
+The scnerios are running for 60 seconds and timer counting how meny seconds left to the game to end.
+The timer located in the left corner and it's update for each second the game is running.      
