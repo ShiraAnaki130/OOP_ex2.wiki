@@ -29,10 +29,11 @@ The color of the pokemon is based on the direction of the edge he is currently o
 If the direction of the pokemon edge is starting with a smaller key from the destination key the type of the pokemon is -1 and the color will be green, otherwise, the type of the pokemon is 1 and his color will be yellow.
 Each pokemon has credit points for the agents to collect, each time the agents eat the pokemon another one will appear.
 
-## How the game go?
-In each scenario, the agents have 60 seconds to catch as many pokemon they can.
+## How the game goes?
+In each scenario, the agents have 60 seconds to catch as many pokemons as they can.
 They are starting the game in the correct position to catch the pokemon with the biggest value on the board.
-The agent selects the next pokemon by his distance from the current pokemon they catch if they are more then one agent, the agents check if the pokemon is a target for other agents and try to go to the next closest pokemon there are times the agents can't choose the closest pokemon and they go to biggest pokemon on the board.
+The agent selects the next pokemon by his distance from the current pokemon they catch, if there is more then one agent, the agents check if the pokemon is a target for other agents and try to go to the next closest pokemon.
+There are times the agents can't choose the closest pokemon and they go to the biggest pokemon on the board.
 The movement of the agent is by the shortest root they find to the correct position to catch the pokemon.
 
 ## The graphics
@@ -40,12 +41,12 @@ The movement of the agent is by the shortest root they find to the correct posit
 ### The agents
 ![](https://cdn1.bbcode0.com/uploads/2020/12/13/96ed4d6e874a1918ecbb3107d6ce0be2-full.jpg) 
 
-The agents that travel on the graph are rad with a title mark of their id.
+The agents that travel on the graph are red with a title mark representing their id.
 
 ![](https://cdn1.bbcode0.com/uploads/2020/12/13/7aa4fc37196856fa2b74d4fd066f9cde-full.jpg)
 
-The agent's grade depends on the sum and values of the pokemons each one catch and update on the right corner of the graph.
-The scour board resizes according to the number of agents that travel on the graph.
+The agents' grade depends on the sum and values of the pokemons each one catches and updates on the right corner of the graph.
+The scoreboard resizes according to the number of agents that travel on the graph.
 
 ### The pokemons
 
@@ -60,4 +61,4 @@ Each pokemon has a mark with the same color that represents the value of the pok
 ![](https://cdn1.bbcode0.com/uploads/2020/12/13/d4a2a33d78f087ea8b70378256713334-full.jpg)
   
 The scenarios are running for 60 seconds and the timer counting how many seconds left for the game to end.
-The timer located in the left corner and its update for each second the game is running.      
+The timer located in the left corner and its updated for each second the game is running.      
