@@ -1,13 +1,14 @@
 
-![](https://media.comicbook.com/2020/08/pokemon-anniversary-logo-1233520.jpeg?auto=webp&width=600&height=314&crop=1200:628,smart)
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/2c473a01961f01154b746517953121a7-full.jpg)
+
 # pokemon challange
 
 ## What is the pokemon challenge?
 The pokemon challenge is a game where agents try to catch as many pokemons as possible.
-The game has 24 scenarios of playgrounds. playgrounds are graphs on which pokemons spawns.
+The game has 24 [0,23] scenarios of playgrounds. playgrounds are graphs on which pokemons spawns.
 The agents travel on the playgrounds and catch every pokemon they meet.
 The agents movement is based on algorithms that try to find the best route possible.  
-![](https://cdn1.bbcode0.com/uploads/2020/12/13/f62f696b6b69312de98e2e432892c398-full.png)
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/4aa0d2c43e16f0b722a11edc7c8de7bd-full.png)
 
 ## How pokemon challenge is built?
 
@@ -39,18 +40,24 @@ The movement of the agent is by the shortest root they find to the correct posit
 ## The graphics
 
 ### The agents
-![](https://cdn1.bbcode0.com/uploads/2020/12/13/96ed4d6e874a1918ecbb3107d6ce0be2-full.jpg) 
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/b76e6de876dfdb9d81cbf3a387f02e6a-full.png) 
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/3662fba0cd286eb788c9cd1b4bed1375-full.png) 
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/f8673509ad10d648abec8ed1fdeb5b76-full.png) 
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/4c9f64e69741d57274a26d925d4b717c-full.png)
 
 The agents that travel on the graph are red with a title mark representing their id.
 
-![](https://cdn1.bbcode0.com/uploads/2020/12/13/7aa4fc37196856fa2b74d4fd066f9cde-full.jpg)
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/b72ec7e4d9651afbfdad73d633b7d724-full.jpg)
 
 The agents' grade depends on the sum and values of the pokemons each one catches and updates on the right corner of the graph.
 The scoreboard resizes according to the number of agents that travel on the graph.
 
 ### The pokemons
 
-![](https://cdn1.bbcode0.com/uploads/2020/12/13/cbfd25ae47ca72e06af1a2f33cf00bd6-full.jpg)
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/df5ee25b227daef25bed3190a922ef38-full.png)
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/a351f9b527d278dd8368ae63e259a4d3-full.png)
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/8519a3d56d0bd4ac8ecbfbd574ec6add-full.png)
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/ff870a0c21e9c15141801b7a568a05d9-full.png)
 
 There are two kinds of pokemons on the board, green and yellow.
 The green ones are directed from the vertex with a small key to one with a bigger key, and the yellow pokemons are directed from the vertex with a big key to a smaller key.
@@ -58,7 +65,7 @@ Each pokemon has a mark with the same color that represents the value of the pok
 
 ### The time
 
-![](https://cdn1.bbcode0.com/uploads/2020/12/13/d4a2a33d78f087ea8b70378256713334-full.jpg)
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/7f7bd4eb1f7ca319b328960e1c8df435-full.jpg)
   
 The scenarios are running for 60 seconds and the timer counting how many seconds left for the game to end.
 The timer located in the left corner and its updated for each second the game is running.      
