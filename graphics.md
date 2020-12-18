@@ -1,5 +1,7 @@
 ## The graphics
 
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/7ce50c804a7fecded88370a3d1ea9526-full.jpg)
+
 ### The agents
 ![](https://cdn1.bbcode0.com/uploads/2020/12/18/b76e6de876dfdb9d81cbf3a387f02e6a-full.png) 
 ![](https://cdn1.bbcode0.com/uploads/2020/12/18/3662fba0cd286eb788c9cd1b4bed1375-full.png) 
