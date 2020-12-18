@@ -26,7 +26,7 @@ The object of GeoLocation keeps 3 coordination point and has a function to calcu
 dw_graph_algorithms - algorithm class for directed_weighted_graph.
 The class that implements this interface in our project is DWGaph_Algo.
 This class needs to init with a directed_weighted_graph before doing any algorithm function.
-There is an inner class AlgoNodeInfo in this class that keep the info that necessary for the algorithms include weight and parent.
+There is an inner class AlgoNodeInfo in this class that keeps the info that necessary for the algorithms include weight and parent.
 
 > ![](https://cdn1.bbcode0.com/uploads/2020/12/18/523493b53fc2c20a507ebdb87ca0484e-full.png)
  isconnected: this function checks if the graph is fully connected. The algorithm tries to reach from starting node_data to all node_date on the graph with the BFS algorithm, we use Queue to keep the node that the algorithm will check and set a mark to not add them again to the queue after polling them, it's has a set that keeps all the node_data its poll from the Queue and compare this size with the size of the graph.
@@ -40,4 +40,42 @@ the algorithm uses a priority queue to keep the nodes that the algorithm will ch
 shortestPath: this function accepts source and destination keys and checks the shortest path between them. the algorithm uses a priority queue to keep the nodes that the algorithm will check and set a mark to not add them again to the queue after polling them, the priority of the queue is the AlgoNodeInfo weight distance from the source vertex so far and looking for the destination vertex. for each vertex in the queue, the algorithm checks his directed edge distance and the closest to the source set itself as a parent in AlgoNodeInfo, after the algorithm finishes, it sorts the node_data of the parent by weight and returns a List of the path. if their no path the algorithm returns null.
 
 > ![](https://cdn1.bbcode0.com/uploads/2020/12/18/523493b53fc2c20a507ebdb87ca0484e-full.png)
-save: this function save the current grapn in json format
+save: this function save the current grapn in json format - 
+`{"Edges":[
+{"src":1,
+"w":2.113816467537033,
+"dest":2}
+,{"src":1,
+"w":1.3658974357026388,
+"dest":3}],
+,"Nodes":[
+{"pos":"0.0,0.0,0.0",
+"id":1},
+{"pos":"0.0,0.0,0.0",
+"id":2},
+{"pos":"0.0,0.0,0.0",
+"id":3}]}`
+
+> ![](https://cdn1.bbcode0.com/uploads/2020/12/18/523493b53fc2c20a507ebdb87ca0484e-full.png)
+load: this function load a json file and create a graph from it.
+the format- 
+`{"Edges":[
+{"src":1,
+"w":2.113816467537033,
+"dest":2}
+,{"src":1,
+"w":1.3658974357026388,
+"dest":3}],
+,"Nodes":[
+{"pos":"0.0,0.0,0.0",
+"id":1},
+{"pos":"0.0,0.0,0.0",
+"id":2},
+{"pos":"0.0,0.0,0.0",
+"id":3}]}`
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/af36177e1b03e8b81a05374d544dd49f-full.png)game_servise :
+this interface we didn't need to implement only been used in the gameClient package.
+
+# gameClient
+## unit 
