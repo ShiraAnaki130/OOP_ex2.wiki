@@ -40,7 +40,7 @@ the algorithm uses a priority queue to keep the nodes that the algorithm will ch
 shortestPath: this function accepts source and destination keys and checks the shortest path between them. the algorithm uses a priority queue to keep the nodes that the algorithm will check and set a mark to not add them again to the queue after polling them, the priority of the queue is the AlgoNodeInfo weight distance from the source vertex so far and looking for the destination vertex. for each vertex in the queue, the algorithm checks his directed edge distance and the closest to the source set itself as a parent in AlgoNodeInfo, after the algorithm finishes, it sorts the node_data of the parent by weight and returns a List of the path. if their no path the algorithm returns null.
 
 > ![](https://cdn1.bbcode0.com/uploads/2020/12/18/523493b53fc2c20a507ebdb87ca0484e-full.png)
-save: this function save the current grapn in json format - 
+save: this function save the current grapn in JSON format - 
 `{"Edges":[
 {"src":1,
 "w":2.113816467537033,
@@ -57,7 +57,7 @@ save: this function save the current grapn in json format -
 "id":3}]}`
 
 > ![](https://cdn1.bbcode0.com/uploads/2020/12/18/523493b53fc2c20a507ebdb87ca0484e-full.png)
-load: this function load a json file and create a graph from it.
+load: this function load a JSON file and create a graph from it.
 the format- 
 `{"Edges":[
 {"src":1,
@@ -78,4 +78,26 @@ the format-
 this interface we didn't need to implement only been used in the gameClient package.
 
 # gameClient
-## unit 
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/bc8f18ea0662920002663ada3f2becc3-full.png)
+unit: storage class given with the assignment to translate the location of the objects of the game to the window coordination of the game in play.
+include class Point3D, Rang, Rand2D, Rang2Rang.
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/af36177e1b03e8b81a05374d544dd49f-full.png)
+CL_Agents- represent an agent in the game.
+The object of CL_Agent has a unique ID, value, speed, source key to start with, and destination key, in addition, the object can keep his current edge and pokemon he needs to catch. 
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/af36177e1b03e8b81a05374d544dd49f-full.png)
+CL_Pokemon- represents a pokemon in the game.
+The object of CL_Apokemon has a value and a type {-1,1} associated with the direction of the edge it's on, the pokemon keeps the edge it's on.
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/af36177e1b03e8b81a05374d544dd49f-full.png)
+Arena - represents the area of the playground and keeps all information.
+The arena class load JSON files and translate them to lists of CL_Agents, CL_pokemons, and directed_weighted_graph.
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/af36177e1b03e8b81a05374d544dd49f-full.png)
+myFram - create the window of the game and initialize myPanel object.
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/af36177e1b03e8b81a05374d544dd49f-full.png)
+MyPanel - the class that draws the play. myPanel has a function that draws the graph by his vertex and edge, a function that draws the agent by its id this function has 4 types of Pokeball icons that choose repeatedly, a function that draws the pokemon by its value and it splits into four options type of the pokemon is 1 and the value is [0,10).
+
+ 
