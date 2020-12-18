@@ -7,7 +7,8 @@
 The pokemon challenge is a game where agents try to catch as many pokemons as possible.
 The game has 24 scenarios of playgrounds ([0,23]). playgrounds are graphs on which pokemons spawns.
 The agents travel on the playgrounds and catch every pokemon they meet.
-The agents movement is based on algorithms that try to find the best route possible.  
+The agents movement is based on algorithms that try to find the best route possible. 
+ 
 ![](https://cdn1.bbcode0.com/uploads/2020/12/18/4aa0d2c43e16f0b722a11edc7c8de7bd-full.png)
 
 ## How pokemon challenge is built?
