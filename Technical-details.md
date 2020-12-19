@@ -41,38 +41,12 @@ shortestPath: this function accepts source and destination keys and checks the s
 
 > ![](https://cdn1.bbcode0.com/uploads/2020/12/18/523493b53fc2c20a507ebdb87ca0484e-full.png)
 save: this function save the current grapn in JSON format - 
-`{"Edges":[
-{"src":1,
-"w":2.113816467537033,
-"dest":2}
-,{"src":1,
-"w":1.3658974357026388,
-"dest":3}],
-,"Nodes":[
-{"pos":"0.0,0.0,0.0",
-"id":1},
-{"pos":"0.0,0.0,0.0",
-"id":2},
-{"pos":"0.0,0.0,0.0",
-"id":3}]}`
+`{"Edges":[{"src":1,"w":2.113816467537033,"dest":2},{"src":1,"w":1.3658974357026388,"dest":3}],"Nodes":[{"pos":"0.0,0.0,0.0","id":1},{"pos":"0.0,0.0,0.0","id":2},{"pos":"0.0,0.0,0.0","id":3}]}`
 
 > ![](https://cdn1.bbcode0.com/uploads/2020/12/18/523493b53fc2c20a507ebdb87ca0484e-full.png)
 load: this function load a JSON file and create a graph from it.
 the format- 
-`{"Edges":[
-{"src":1,
-"w":2.113816467537033,
-"dest":2}
-,{"src":1,
-"w":1.3658974357026388,
-"dest":3}],
-,"Nodes":[
-{"pos":"0.0,0.0,0.0",
-"id":1},
-{"pos":"0.0,0.0,0.0",
-"id":2},
-{"pos":"0.0,0.0,0.0",
-"id":3}]}`
+`{"Edges":[{"src":1,"w":2.113816467537033,"dest":2},{"src":1,"w":1.3658974357026388,"dest":3}],"Nodes":[{"pos":"0.0,0.0,0.0","id":1},{"pos":"0.0,0.0,0.0","id":2},{"pos":"0.0,0.0,0.0","id":3}]}`
 
 ![](https://cdn1.bbcode0.com/uploads/2020/12/18/af36177e1b03e8b81a05374d544dd49f-full.png)game_servise :
 this interface we didn't need to implement only been used in the gameClient package.
@@ -98,6 +72,23 @@ The arena class load JSON files and translate them to lists of CL_Agents, CL_pok
 myFram - create the window of the game and initialize myPanel object.
 
 ![](https://cdn1.bbcode0.com/uploads/2020/12/18/af36177e1b03e8b81a05374d544dd49f-full.png)
-MyPanel - the class that draws the play. myPanel has a function that draws the graph by his vertex and edge, a function that draws the agent by its id this function has 4 types of Pokeball icons that choose repeatedly, a function that draws the pokemon by its value and it splits into four options type of the pokemon is 1 and the value is [0,10).
+MyPanel - The class that draws the play. myPanel has a function that draws the graph by its vertexes and edges, a function that draws the agent by its id this function has 4 types of Pokeball icons that choose repeatedly, a function that draws the pokemon by its value and it splits into four options, type of the pokemon is 1 and the value is [0,10) will be Psyduck, type of the pokemon is 1 and the value is more than 10 will be Charmander, type of the pokemon is -1 and the value is [0,10) will be Jigglypuff,  type of the pokemon is -1 and the value is more than 10 will be Snorlax. in addition, this class has a function that draws the information of the game on the top.
 
- 
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/af36177e1b03e8b81a05374d544dd49f-full.png)
+Ex2_client- this class represents the scenario that the player chooses.
+this class initializes the GUI of the scenario and chooses the first position of the agents. this class runs until the game ends and moves the agents on the board by the shortest path to the biggest closest pokemon not chosen by the other agents on the graph.
+if there are not any pokemon to go they will wait for the next pokemon to appear.
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/af36177e1b03e8b81a05374d544dd49f-full.png)
+Ex2 - this class this the GUI of the login in the beginning. this class start a scenario for an ID and create a new game for the player to play.
+if the program starts from the CMD with ID and a scenario the class will avoid the login window and will start the scenario.
+
+# addittion class and directories
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/bc8f18ea0662920002663ada3f2becc3-full.png)
+data - this directory keeps all JSON files for the game to run, and all pictures use with the GUI classes. 
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/bc8f18ea0662920002663ada3f2becc3-full.png)
+test - this directory keeps the tests we do to inform that the function we write worked as we wished to.
+
+![](https://cdn1.bbcode0.com/uploads/2020/12/18/523493b53fc2c20a507ebdb87ca0484e-full.png)
+Ex2 - the jar to run the program. 
