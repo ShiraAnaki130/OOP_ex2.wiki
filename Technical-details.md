@@ -95,4 +95,4 @@ data - This directory keeps all JSON files for the game to run, and all pictures
 test - This directory keeps the tests we do to inform that the function we wrote worked properly.
 
 ![](https://cdn1.bbcode0.com/uploads/2020/12/18/523493b53fc2c20a507ebdb87ca0484e-full.png)
-Ex2 - The jar to run the program. 
+Ex2.jar - The jar to run the program. 
