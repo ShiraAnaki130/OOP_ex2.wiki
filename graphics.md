@@ -8,7 +8,7 @@
 ![](https://cdn1.bbcode0.com/uploads/2020/12/18/f8673509ad10d648abec8ed1fdeb5b76-full.png) 
 ![](https://cdn1.bbcode0.com/uploads/2020/12/18/4c9f64e69741d57274a26d925d4b717c-full.png)
 
-There are four kinds of pokeball icons that represent the agents, if there are more than four agents the icons will repeat their self
+There are four kinds of Pokeball icons that represent the agents, if there are more than four agents the icons will repeat their self
 The agents that travel on the graph have a title mark representing their id.
 
 ![](https://cdn1.bbcode0.com/uploads/2020/12/18/b72ec7e4d9651afbfdad73d633b7d724-full.jpg)
