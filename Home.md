@@ -42,3 +42,4 @@ The agent selects the next pokemon by his distance from the current pokemon they
 The movement of the agent is by the shortest root they find to the correct position to catch the pokemon.
 
 # Game scoreboard
+![](https://cdn1.bbcode0.com/uploads/2020/12/21/57d3761e76a025bb9a0df441b12a6171-full.png)
