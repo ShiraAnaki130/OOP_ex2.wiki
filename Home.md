@@ -41,3 +41,4 @@ They are starting the game in the correct position to catch the pokemon with the
 The agent selects the next pokemon by his distance from the current pokemon they are about to catch, if there is more then one agent, the agents check if the pokemon is a target for other agents and try to go to the next closest pokemon.
 The movement of the agent is by the shortest root they find to the correct position to catch the pokemon.
 
+# Game scoreboard
